@@ -1,0 +1,56 @@
+:root {
+    --de-navy: #0f172a;
+    --de-accent: #2563eb;
+    --de-bg: #f1f5f9;
+}
+body {
+    background-color: var(--de-bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #1e293b;
+}
+.auth-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+.auth-card {
+    max-width: 980px;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+    background: #ffffff;
+}
+.auth-brand-panel {
+    background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    padding: 2.5rem;
+}
+.role-pill-btn { font-size: 0.78rem; padding: 0.3rem 0.65rem; border-radius: 20px; }
+.navbar-driveeasy { background-color: var(--de-navy); }
+.kpi-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    transition: transform 0.15s ease;
+}
+.kpi-card:hover { transform: translateY(-2px); }
+.vehicle-card img {
+    height: 165px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.invoice-pre {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    white-space: pre-wrap;
+}
+.nav-pills .nav-link { color: #334155; font-weight: 500; border-radius: 8px; }
+.nav-pills .nav-link.active { background-color: var(--de-accent); color: #ffffff; }
